@@ -701,9 +701,10 @@ footer {
         font-size: 0.85rem;
     }
 
-    .btn-lang {
+    .btn-lang,
+    .btn-nav-back {
         position: static;
-        margin-top: 1rem;
+        margin-top: 0.8rem;
     }
 
     .hero-title {
@@ -770,3 +771,420 @@ footer {
     border: 1px solid var(--card-border);
     background-color: #ffffff;
 }
+
+/* M.O.O.V.N.I. Specific Styles */
+.highlight-badge-moovni {
+    background: rgba(168, 85, 247, 0.15);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+.moovni-card {
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.moovni-card:hover {
+    border-color: rgba(192, 132, 252, 0.5);
+    box-shadow: 0 10px 30px -10px rgba(168, 85, 247, 0.3);
+}
+
+/* Navbar Back Button */
+.btn-nav-back {
+    position: absolute;
+    left: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.4rem 0.9rem;
+    border-radius: 100px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--card-border);
+    transition: all 0.2s ease;
+}
+
+.btn-nav-back:hover {
+    color: var(--text-main);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Moovni Dedicated Page Container */
+.moovni-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 7rem 2rem 4rem 2rem;
+}
+
+.hero-app-section {
+    padding: 2rem 0 4rem 0;
+}
+
+.app-hero-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.app-logo-wrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.moovni-big-logo {
+    width: 180px;
+    height: 180px;
+    border-radius: 36px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    position: relative;
+    z-index: 2;
+}
+
+.logo-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.4) 0%, rgba(0, 240, 255, 0.15) 50%, transparent 70%);
+    filter: blur(20px);
+    z-index: 1;
+}
+
+.app-hero-text {
+    flex: 1;
+}
+
+.app-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.9rem;
+    background: rgba(0, 240, 255, 0.1);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.app-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #00f0ff, #a855f7, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+}
+
+.app-subtitle {
+    font-size: 1.3rem;
+    color: #d8b4fe;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.app-lead {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    max-width: 650px;
+}
+
+.app-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.8rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: var(--text-main);
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-glow {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.btn-glow:hover {
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+}
+
+/* Sections */
+.moovni-section {
+    padding: 4rem 0;
+    border-top: 1px solid var(--card-border);
+}
+
+/* Features Grid */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.feature-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    background: var(--card-hover);
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.feature-icon {
+    font-size: 2.2rem;
+    color: #c084fc;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Gestures Grid */
+.gestures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.gesture-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: rgba(18, 18, 20, 0.85);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-color: var(--card-color);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  backdrop-filter: blur(10px);
+}
+
+.gesture-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px var(--card-color);
+}
+
+.gesture-icon {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  color: var(--card-color);
+}
+
+.gesture-icon svg {
+  width: 26px;
+  height: 26px;
+  stroke: var(--card-color);
+}
+
+.gesture-icon.text-icon {
+  font-size: 28px;
+  font-weight: 800;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.gesture-info h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.gesture-info p {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: #a1a1aa;
+}
+
+/* Tech Grid */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.tech-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.8rem;
+    backdrop-filter: blur(10px);
+}
+
+.tech-icon {
+    font-size: 1.8rem;
+    color: #38bdf8;
+    margin-bottom: 0.8rem;
+}
+
+.tech-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.tech-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Support Section */
+.support-section {
+    padding-bottom: 6rem;
+}
+
+.support-box {
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.08), rgba(0, 240, 255, 0.05));
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    border-radius: 24px;
+    padding: 3rem 2.5rem;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.support-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.support-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 1rem;
+    background: rgba(168, 85, 247, 0.2);
+    color: #d8b4fe;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.support-header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.support-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.support-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+}
+
+.support-email-text {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.support-email-text strong {
+    color: var(--text-main);
+}
+
+/* FAQ */
+.faq-container {
+    border-top: 1px solid var(--card-border);
+    padding-top: 2.5rem;
+}
+
+.faq-container h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.faq-item {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.faq-item h4 {
+    font-size: 1.05rem;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Responsive Moovni Page */
+@media (max-width: 868px) {
+    .app-hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .app-lead {
+        margin: 0 auto 1.5rem auto;
+    }
+
+    .app-pills {
+        justify-content: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .support-box {
+        padding: 2rem 1.2rem;
+    }
+}
+

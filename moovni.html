@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.O.O.V.N.I. — Alien Cow Rescue Game | Suporte & Detalhes</title>
+    <meta name="description" content="Página oficial e Central de Suporte do aplicativo M.O.O.V.N.I. (Alien Cow Rescue Game) para macOS. Jogo arcade retrô hands-free com visão computacional a 60 FPS.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="moovni-page">
+    <!-- ShaderGradient Background -->
+    <div id="shader-bg" class="site-background"></div>
+    
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react",
+        "react-dom/client": "https://esm.sh/react-dom/client",
+        "@shadergradient/react": "https://esm.sh/@shadergradient/react",
+        "three": "https://esm.sh/three",
+        "@react-three/fiber": "https://esm.sh/@react-three/fiber"
+      }
+    }
+    </script>
+    <script type="module">
+      import React from 'react';
+      import { createRoot } from 'react-dom/client';
+      import { ShaderGradientCanvas, ShaderGradient } from '@shadergradient/react';
+
+      const root = createRoot(document.getElementById('shader-bg'));
+      root.render(
+        React.createElement(ShaderGradientCanvas, 
+          { style: { width: '100%', height: '100%', pointerEvents: 'none' } },
+          React.createElement(ShaderGradient, {
+            animate: "on",
+            axesHelper: "off",
+            bgColor1: "#000000",
+            bgColor2: "#000000",
+            brightness: 1,
+            color1: "#803e08",
+            color2: "#3022ca",
+            color3: "#212121",
+            destination: "onCanvas",
+            embedMode: "off",
+            envPreset: "city",
+            format: "gif",
+            fov: 45,
+            frameRate: 10,
+            gizmoHelper: "hide",
+            grain: "off",
+            lightType: "3d",
+            pixelDensity: 1,
+            type: "waterPlane",
+            uAmplitude: 0,
+            uFrequency: 0,
+            uDensity: 1.5,
+            uSpeed: 0.1,
+            uStrength: 1.5,
+            uTime: 8,
+            positionX: 0,
+            positionY: 0,
+            positionZ: 0,
+            rotationX: 50,
+            rotationY: 0,
+            rotationZ: -60,
+            cAzimuthAngle: 180,
+            cDistance: 2.8,
+            cPolarAngle: 80,
+            cameraZoom: 9.1,
+            wireframe: false
+          })
+        )
+      );
+    </script>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="./index.html#projects" class="btn-nav-back">
+                <i class="ph ph-arrow-left"></i> <span data-i18n="moovni-back">Voltar ao Portfólio</span>
+            </a>
+            <div class="nav-links">
+                <a href="#visao-geral" data-i18n="moovni-nav-overview">Visão Geral</a>
+                <a href="#gestos" data-i18n="moovni-nav-gestures">Gestos</a>
+                <a href="#tecnologias" data-i18n="moovni-nav-tech">Arquitetura</a>
+                <a href="#suporte" data-i18n="moovni-nav-support">Suporte & FAQ</a>
+            </div>
+            <button id="lang-toggle" class="btn-lang" aria-label="Mudar idioma">
+                <i class="ph ph-globe"></i> <span id="lang-text">EN</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="moovni-container">
+        <!-- Hero Section -->
+        <section id="hero-moovni" class="hero-app-section">
+            <div class="app-hero-content">
+                <div class="app-logo-wrapper">
+                    <img src="./applogos/moovni.png" alt="M.O.O.V.N.I. Logo" class="moovni-big-logo">
+                    <div class="logo-glow"></div>
+                </div>
+                <div class="app-hero-text">
+                    <span class="app-badge"><i class="ph ph-desktop"></i> macOS Game • Apple Silicon & Intel</span>
+                    <h1 class="app-title">M.O.O.V.N.I.</h1>
+                    <p class="app-subtitle">Alien Cow Rescue Game</p>
+                    <p class="app-lead" data-i18n="moovni-hero-lead">
+                        Um jogo estilo arcade retrô sem toque (hands-free) onde você salva vacas e porquinhos de abduções extraterrestres desenhando gestos no ar em tempo real.
+                    </p>
+                    
+                    <div class="app-pills">
+                        <span class="pill"><i class="ph ph-hand-swipe-right"></i> 60 FPS Hand Tracking</span>
+                        <span class="pill"><i class="ph ph-shield-check"></i> 100% On-Device Privacy</span>
+                        <span class="pill"><i class="ph ph-lightning"></i> Vision + CoreML</span>
+                        <span class="pill"><i class="ph ph-waveform"></i> App Intents / Siri</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#suporte" class="btn btn-primary btn-glow">
+                            <i class="ph ph-headset"></i> <span data-i18n="moovni-btn-support">Central de Suporte</span>
+                        </a>
+                        <a href="mailto:leonelfhernandez@icloud.com?subject=[Suporte%20M.O.O.V.N.I.]%20Dúvida%20ou%20Contato" class="btn btn-secondary">
+                            <i class="ph ph-envelope-simple"></i> <span data-i18n="moovni-btn-email">Contato Direto</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visão Geral -->
+        <section id="visao-geral" class="moovni-section">
+            <div class="section-header">
+                <h2><span translate="no">🎮</span> <span data-i18n="moovni-sec1-title">Visão Geral & Gameplay</span></h2>
+                <p data-i18n="moovni-sec1-subtitle">Mecânica retro arcade hands-free acionada por visão computacional.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-hand-pointing"></i></div>
+                    <h3 data-i18n="moovni-feat1-h3">Ativação por Pinch</h3>
+                    <p data-i18n="moovni-feat1-p">Basta juntar o polegar e o indicador no ar para começar a desenhar instantaneamente. A câmera rastreia suas mãos a 60 quadros por segundo com resposta imediata.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-cow"></i></div>
+                    <h3 data-i18n="moovni-feat2-h3">Resgate de Animais</h3>
+                    <p data-i18n="moovni-feat2-p">Evite que vacas malhadas, vacas marrons e porquinhos sejam levados pelos feixes tratores dos OVNIs replicando o símbolo exibido em cada nave.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-sun-dim"></i></div>
+                    <h3 data-i18n="moovni-feat3-h3">Ciclo Dia & Noite</h3>
+                    <p data-i18n="moovni-feat3-p">Ao atingir pontuações elevadas (a partir de 1000 pontos), o cenário dinâmico transita suavemente para a noite com iluminação especial e efeitos de partículas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gestos no Ar -->
+        <section id="gestos" class="moovni-section">
+            <div class="section-header">
+                <h2><span translate="no">✨</span> <span data-i18n="moovni-sec2-title">Gestos Suportados no Ar</span></h2>
+                <p data-i18n="moovni-sec2-subtitle">Desenhe os símbolos correspondentes no ar para desativar o feixe do OVNI.</p>
+            </div>
+
+            <div class="gestures-grid">
+                <!-- Quadrado -->
+                <div class="gesture-card" style="--card-color: #00E5FF;">
+                    <div class="gesture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                        </svg>
+                    </div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g1-title">Quadrado</h4>
+                        <p data-i18n="moovni-g1-desc">Desenhe 4 lados retos</p>
+                    </div>
+                </div>
+                <!-- Círculo -->
+                <div class="gesture-card" style="--card-color: #E040FB;">
+                    <div class="gesture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                            <circle cx="12" cy="12" r="9"></circle>
+                        </svg>
+                    </div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g2-title">Círculo</h4>
+                        <p data-i18n="moovni-g2-desc">Desenhe uma volta redonda</p>
+                    </div>
+                </div>
+                <!-- Triângulo -->
+                <div class="gesture-card" style="--card-color: #FF9100;">
+                    <div class="gesture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12,3 3,20 21,20"></polygon>
+                        </svg>
+                    </div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g3-title">Triângulo</h4>
+                        <p data-i18n="moovni-g3-desc">Desenhe um triângulo com 3 pontas</p>
+                    </div>
+                </div>
+                <!-- Letra V -->
+                <div class="gesture-card" style="--card-color: #00E676;">
+                    <div class="gesture-icon text-icon" translate="no">V</div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g4-title">Letra V</h4>
+                        <p data-i18n="moovni-g4-desc">Faça um movimento rápido em V</p>
+                    </div>
+                </div>
+                <!-- Letra Z -->
+                <div class="gesture-card" style="--card-color: #FFEA00;">
+                    <div class="gesture-icon text-icon" translate="no">Z</div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g5-title">Letra Z</h4>
+                        <p data-i18n="moovni-g5-desc">Desenhe um Z no ar</p>
+                    </div>
+                </div>
+                <!-- Infinito -->
+                <div class="gesture-card" style="--card-color: #FF1744;">
+                    <div class="gesture-icon text-icon" translate="no">∞</div>
+                    <div class="gesture-info">
+                        <h4 data-i18n="moovni-g6-title">Infinito</h4>
+                        <p data-i18n="moovni-g6-desc">Desenhe um laço em 8 deitado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arquitetura & Recursos Nativos -->
+        <section id="tecnologias" class="moovni-section">
+            <div class="section-header">
+                <h2><span translate="no">⚡</span> <span data-i18n="moovni-sec3-title">Arquitetura & Recursos Nativos Apple</span></h2>
+                <p data-i18n="moovni-sec3-subtitle">Desenvolvido com tecnologias modernas e otimizadas para o macOS.</p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-eye"></i></div>
+                    <h3>Vision & CoreML</h3>
+                    <p data-i18n="moovni-t1">Inferência de inteligência artificial e visão computacional rodando a 60 FPS com baixíssimo uso de CPU/GPU no Apple Silicon e Intel.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-game-controller"></i></div>
+                    <h3>SpriteKit Engine 2D</h3>
+                    <p data-i18n="moovni-t2">Animações fluidas de animais no pasto, feixes de luz pulsantes com partículas e física responsiva.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-speaker-high"></i></div>
+                    <h3>Áudio 8-Bit & Configurações</h3>
+                    <p data-i18n="moovni-t3">BGM retrô em loop e SFX individuais (`Moo`, `Pig`, `Point1`, `Ovni`) com controles independentes salvos via `UserDefaults`.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-robot"></i></div>
+                    <h3>Siri & Modo "Prompt Waiter"</h3>
+                    <p data-i18n="moovni-t4">Suporte nativo a App Intents (`AppShortcutsProvider`). Permite pausar 1 a 2 minutos com comando de voz enquanto você aguarda a resposta de IAs (ChatGPT/Claude).</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-lock-key"></i></div>
+                    <h3>100% On-Device Privacy</h3>
+                    <p data-i18n="moovni-t5">Sua câmera nunca grava nem envia imagens para servidores. Toda a inferência de visão ocorre exclusivamente dentro da memória do seu Mac.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="ph ph-cpu"></i></div>
+                    <h3>Thread-Safety & Concorrência</h3>
+                    <p data-i18n="moovni-t6">Gerenciamento seguro de threads utilizando `NSRecursiveLock` para garantir taxa de quadros estável sem data races durante o rastreamento rápido.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Central de Suporte App Store Connect -->
+        <section id="suporte" class="moovni-section support-section">
+            <div class="support-box">
+                <div class="support-header">
+                    <div class="support-badge"><i class="ph ph-lifebuoy"></i> App Store Support Hub</div>
+                    <h2 data-i18n="moovni-supp-title">Central de Suporte & Atendimento</h2>
+                    <p data-i18n="moovni-supp-subtitle">Precisa de ajuda, tem alguma dúvida ou encontrou um problema no M.O.O.V.N.I.? Estamos aqui para ajudar!</p>
+                </div>
+
+                <div class="support-actions">
+                    <a href="mailto:leonelfhernandez@icloud.com?subject=[Suporte%20M.O.O.V.N.I.]%20Ajuda%20/%20Dúvida" class="btn btn-primary btn-lg btn-glow">
+                        <i class="ph ph-envelope-simple-open"></i> <span data-i18n="moovni-btn-contact-support">Enviar E-mail de Suporte</span>
+                    </a>
+                    <div class="support-email-text">
+                        <span data-i18n="moovni-supp-email-lbl">E-mail direto:</span> <strong>leonelfhernandez@icloud.com</strong>
+                    </div>
+                </div>
+
+                <div class="faq-container">
+                    <h3><i class="ph ph-question" translate="no"></i> <span data-i18n="moovni-faq-title">Perguntas Frequentes (FAQ)</span></h3>
+
+                    <div class="faq-item">
+                        <h4 data-i18n="moovni-faq1-q">Quais são os requisitos mínimos para rodar o M.O.O.V.N.I.?</h4>
+                        <p data-i18n="moovni-faq1-a">O jogo requer macOS 13.0 (Ventura) ou superior e funciona tanto em Macs com chips Apple Silicon (M1/M2/M3/M4) quanto Intel. Você precisa ter a câmera integrada do Mac ativa ou utilizar a Câmera de Continuidade com o iPhone.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4 data-i18n="moovni-faq2-q">Minha câmera é gravada ou as imagens são enviadas para a internet?</h4>
+                        <p data-i18n="moovni-faq2-a">Absolutamente não! O M.O.O.V.N.I. processa 100% das imagens da câmera localmente no seu computador via Vision Framework e CoreML. Nenhuma imagem é salva no disco ou transmitida para a nuvem.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4 data-i18n="moovni-faq3-q">Como funciona o comando de voz via Siri ("Modo Prompt Waiter")?</h4>
+                        <p data-i18n="moovni-faq3-a">Basta acionar a Siri no macOS e dizer "E aí Siri, pausa do prompt no MOOVNI". O jogo será aberto automaticamente para uma partida rápida de 1 a 2 minutos enquanto você aguarda o processamento de respostas em ferramentas de IA.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4 data-i18n="moovni-faq4-q">Como desativar a música de fundo ou os efeitos de som?</h4>
+                        <p data-i18n="moovni-faq4-a">No menu principal do jogo ou no menu de pausa, clique nos ícones de áudio (Música e SFX) para mutar ou ajustar individualmente. Suas preferências são salvas automaticamente para as próximas partidas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p data-i18n="footer-copy">&copy; 2026 Leonel Ferraz Hernandez. Todos os direitos reservados.</p>
+            <p class="made-with" data-i18n="footer-made">Desenvolvido com <i class="ph ph-heart"></i> em Porto Alegre.</p>
+        </div>
+    </footer>
+
+    <!-- Script de Traduções e Idiomas -->
+    <script src="./js/translations.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
