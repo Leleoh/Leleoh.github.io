@@ -92,6 +92,7 @@
                 <a href="#visao-geral" data-i18n="moovni-nav-overview">Visão Geral</a>
                 <a href="#gestos" data-i18n="moovni-nav-gestures">Gestos</a>
                 <a href="#tecnologias" data-i18n="moovni-nav-tech">Arquitetura</a>
+                <a href="#privacidade" data-i18n="moovni-nav-privacy">Privacidade</a>
                 <a href="#suporte" data-i18n="moovni-nav-support">Suporte & FAQ</a>
             </div>
             <button id="lang-toggle" class="btn-lang" aria-label="Mudar idioma">
@@ -274,6 +275,102 @@
                     <div class="tech-icon"><i class="ph ph-cpu"></i></div>
                     <h3>Thread-Safety & Concorrência</h3>
                     <p data-i18n="moovni-t6">Gerenciamento seguro de threads utilizando `NSRecursiveLock` para garantir taxa de quadros estável sem data races durante o rastreamento rápido.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Política de Privacidade App Store Connect -->
+        <section id="privacidade" class="moovni-section">
+            <div class="privacy-container">
+                <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
+                    <h2><span translate="no">🔒</span> <span data-i18n="moovni-priv-sec-title">Política de Privacidade</span></h2>
+                    <p data-i18n="moovni-priv-sec-subtitle">Processamento 100% no dispositivo (On-Device) • Conformidade com App Store Connect</p>
+                </div>
+
+                <div class="privacy-banner">
+                    <div class="privacy-banner-info">
+                        <i class="ph ph-shield-check font-icon"></i>
+                        <div class="privacy-banner-text">
+                            <h4 data-i18n="moovni-priv-banner-title">Privacidade Absoluta Garantida</h4>
+                            <p data-i18n="moovni-priv-banner-desc">O M.O.O.V.N.I. foi desenvolvido priorizando a segurança e a privacidade total dos seus dados no macOS.</p>
+                        </div>
+                    </div>
+                    <span class="privacy-updated-badge" data-i18n="moovni-priv-updated">Última atualização: Julho de 2026</span>
+                </div>
+
+                <div class="privacy-grid">
+                    <!-- Câmera e Visão -->
+                    <div class="privacy-card">
+                        <div class="privacy-card-header">
+                            <div class="privacy-card-icon"><i class="ph ph-webcam"></i></div>
+                            <div class="privacy-card-title">
+                                <h3 data-i18n="moovni-priv-c1-title">Uso da Câmera & Visão Computacional</h3>
+                            </div>
+                        </div>
+                        <p data-i18n="moovni-priv-c1-desc">O aplicativo solicita acesso à câmera do Mac exclusivamente para a detecção de gestos (pinch e desenhos no ar) em tempo real a 60 FPS.</p>
+                        <ul>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c1-i1">Processamento 100% local via Vision Framework e CoreML na memória RAM.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c1-i2">Nenhuma imagem ou transmissão de vídeo é gravada ou salva em disco.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c1-i3">Zero transmissão de dados visuais ou biométricos para a nuvem.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Coleta de Dados -->
+                    <div class="privacy-card">
+                        <div class="privacy-card-header">
+                            <div class="privacy-card-icon"><i class="ph ph-user-focus"></i></div>
+                            <div class="privacy-card-title">
+                                <h3 data-i18n="moovni-priv-c2-title">Coleta e Compartilhamento de Dados</h3>
+                            </div>
+                        </div>
+                        <p data-i18n="moovni-priv-c2-desc">Respeitamos integralmente a sua privacidade e não coletamos nenhuma informação pessoal identificável.</p>
+                        <ul>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c2-i1">Zero dados pessoais (nome, e-mail, conta) são exigidos para jogar.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c2-i2">Sem rastreadores (trackers), SDKs de terceiros ou analytics de uso.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c2-i3">Nenhum dado é compartilhado ou vendido a parceiros ou anunciantes.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Armazenamento Local -->
+                    <div class="privacy-card">
+                        <div class="privacy-card-header">
+                            <div class="privacy-card-icon"><i class="ph ph-hard-drives"></i></div>
+                            <div class="privacy-card-title">
+                                <h3 data-i18n="moovni-priv-c3-title">Armazenamento Local (UserDefaults)</h3>
+                            </div>
+                        </div>
+                        <p data-i18n="moovni-priv-c3-desc">Todas as informações necessárias para a execução do jogo permanecem exclusivamente no seu computador.</p>
+                        <ul>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c3-i1">Preferências de áudio (volume de música e efeitos) salvas via UserDefaults.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c3-i2">Sua pontuação máxima (High Score) é salva apenas localmente.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c3-i3">Você pode apagar os dados do app a qualquer momento limpando os arquivos locais.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Voice / Siri -->
+                    <div class="privacy-card">
+                        <div class="privacy-card-header">
+                            <div class="privacy-card-icon"><i class="ph ph-microphone"></i></div>
+                            <div class="privacy-card-title">
+                                <h3 data-i18n="moovni-priv-c4-title">Comandos de Voz & App Intents</h3>
+                            </div>
+                        </div>
+                        <p data-i18n="moovni-priv-c4-desc">O recurso 'Prompt Waiter' interage com o sistema macOS através da API nativa AppShortcutsProvider.</p>
+                        <ul>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c4-i1">Comandos de voz da Siri são processados pelo próprio sistema operacional macOS.</span></li>
+                            <li><i class="ph ph-check-circle"></i> <span data-i18n="moovni-priv-c4-i2">O M.O.O.V.N.I. apenas responde a gatilhos locais para pausar ou abrir o jogo.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="privacy-store-box">
+                    <div class="privacy-store-info">
+                        <i class="ph ph-check-square-offset"></i>
+                        <p data-i18n="moovni-priv-store-text">Link direto verificado para conformidade no <strong>App Store Connect</strong> (Apple Review Guidelines 5.1.1).</p>
+                    </div>
+                    <a href="mailto:leonelfhernandez@icloud.com?subject=[Privacidade%20M.O.O.V.N.I.]%20Contato" class="btn btn-secondary btn-sm">
+                        <i class="ph ph-envelope-simple"></i> Contato de Privacidade
+                    </a>
                 </div>
             </div>
         </section>

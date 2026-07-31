@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Add fade-in class to major sections
     const sections = document.querySelectorAll('section');
-    const projectCards = document.querySelectorAll('.project-card, .feature-card, .gesture-card, .tech-card');
+    const projectCards = document.querySelectorAll('.project-card, .feature-card, .gesture-card, .tech-card, .privacy-card');
     
     // Set up initial state
     sections.forEach(sec => {
